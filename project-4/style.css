@@ -1,0 +1,33 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f7f4ee;
+  color: #12263a;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  color: #000000;
+  margin: 0 0 10px 0;
+}
+
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: #12263a;
+  text-decoration: none;
+}
+
+h1, h2 {
+  font-family: "DM Serif Display", serif;
+  font-weight: normal;
+} 
