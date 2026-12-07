@@ -401,11 +401,10 @@ h1, h2{
     font-weight: bold;
 }
 
-.art-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  margin-bottom: 80px;
+.outline-btn:hover, .white-btn:hover {
+  background: #c93c20;
+  border-color: #c93c20;
+  color: white;
 }
 
 .art-card {
