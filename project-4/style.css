@@ -88,7 +88,7 @@ h1, h2, h3{
 }
 
 #hero h1 {
-  font-size: 64px;
+  font-size: 44px;
   line-height: 1;
   margin-bottom: 20px;
 }
@@ -165,7 +165,7 @@ h1, h2, h3{
 
 #featured img { width: 47%; height: auto; flex-shrink: 0; }
 
-#featured h2 { color: #f7f4ee; font-size: 48px; }
+#featured h2 { color: #f7f4ee; font-size: 34px; }
 
 #featured p { color: #f7f4ee; font-size: 17px; }
 #featured .label {
@@ -194,7 +194,7 @@ h1, h2, h3{
     color: #12263a;
     font-family: Georgia, serif;
     font-weight: normal;
-    font-size: 49px;
+    font-size: 36px;
     line-height: 1.2;
     border-top: 4px solid #f4c95d;
     display: inline-block;
@@ -217,7 +217,7 @@ h1, h2, h3{
 #contact h2{
     font-family: Georgia, serif;
     font-weight: normal;
-    font-size: 39px;
+    font-size: 30px;
     margin: 0;
 }
 
@@ -324,7 +324,7 @@ h1, h2, h3{
   }
 
   #hero h1 {
-    font-size: 48px;
+    font-size: 36px;
   }
 }
 
@@ -338,7 +338,7 @@ h1, h2, h3{
 .page-intro h1 {
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 61px;
+  font-size: 42px;
   margin: 0;
 }
 
@@ -364,7 +364,7 @@ h1, h2, h3{
 .section-title {
   font-family:Georgia, serif;
   font-weight:normal;
-  font-size:36px;
+  font-size:28px;
   margin:30px 0 20px 0;
 }
 
@@ -447,7 +447,7 @@ h1, h2, h3{
 .more-card h2 {
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 32px;
+  font-size: 24px;
 }
 
 .more-card p {
@@ -471,7 +471,7 @@ h1, h2, h3{
 .show-card h2 {
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 32px;
+  font-size: 24px;
   margin: 0;
 }
 
@@ -536,7 +536,7 @@ h1, h2, h3{
   text-align: center;
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 32px;
+  font-size: 28px;
   padding-top: 10px;
 }
 
@@ -547,7 +547,7 @@ h1, h2, h3{
   font-size: 14px; }
 .event-info h3 {
   font-family: Georgia, serif;
-  font-size: 27px;
+  font-size: 22px;
   margin: 0;
 }
 
@@ -568,7 +568,7 @@ h1, h2, h3{
 
 .side-box h3 {
   font-family:Georgia, serif;
-  font-size:27px;
+  font-size:22px;
   margin:0 0 10px 0;
 }
 
@@ -616,7 +616,7 @@ h1, h2, h3{
 .learn-card h2 {
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 32px;
+  font-size: 24px;
   margin: 24px 0 4px 0;
 }
 .learn-card ul {
@@ -697,7 +697,7 @@ h1, h2, h3{
   padding: 24px;
   margin-bottom: 20px;
 }
-.info-box h2 { font-size: 30px; margin: 0; }
+.info-box h2 { font-size: 24px; margin: 0; }
 .info-box p{
     color: #5f646b;
     line-height: 1.6;
@@ -734,7 +734,7 @@ h1, h2, h3{
 .welcome h2 {
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 39px;
+  font-size: 30px;
 }
 .welcome p {
   font-family: "DM Sans", sans-serif;
@@ -760,7 +760,7 @@ h1, h2, h3{
   color: #f7f4ee;
   font-family: Georgia, serif;
   font-weight: normal;
-  font-size: 39px;
+  font-size: 28px;
   line-height: 1.25;
 }
 
@@ -786,7 +786,14 @@ h1, h2, h3{
   font-size: 20px;
   flex: 1;
 }
+.join-cta { margin-top: 0; }
+.join-cta .btn { margin-top: 20px; }
+.give-grid { display: flex; gap: 24px; margin-bottom: 60px; }
+.give-grid .info-box { flex: 1; margin-bottom: 0; }
+.give-grid .info-box p { margin-bottom: 30px; }
+
 @media (max-width: 900px) {
+  .give-grid { flex-direction: column; }
   .sidebar, .building, #info .box { flex: none; }
   .art-card { width: 100%; }
 
