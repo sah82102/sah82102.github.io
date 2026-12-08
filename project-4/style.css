@@ -296,38 +296,6 @@ h1, h2, h3{
   .container { padding: 0 40px; }
 }
 
-@media (max-width: 900px) {
-  .container {
-    padding: 0 20px;
-  }
-
-  .site-header .container,
-  .site-header nav,
-  #hero,
-  #info,
-  .cards,
-  #featured .container,
-  #stats,
-  #contact .container,
-  .footer-top {
-    flex-direction: column;
-    height: auto;
-  }
-
-  #hero img,
-  .hero-text,
-  #info .box,
-  .card,
-  #featured img,
-  .stat {
-    width: 100%;
-  }
-
-  #hero h1 {
-    font-size: 36px;
-  }
-}
-
 .site-header nav a.active {
   font-weight:normal;
   border-bottom:2px solid #c93c20;
@@ -796,20 +764,56 @@ h1, h2, h3{
 .give-grid .info-box p { margin-bottom: 30px; }
 
 @media (max-width: 900px) {
-  .give-grid { flex-direction: column; }
-  .sidebar, .building, #info .box { flex: none; }
-  .art-card { width: 100%; }
+  .container { padding: 0 24px; }
 
-  .show-grid, .events-page, .learn-grid, .visit-top, .steps, .welcome, .explore-row, .past-row, .event {
+  .site-header .container {
     flex-direction: column;
-    gap: 20px;
+    height: auto;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 10px;
   }
+  .site-header nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+  }
+  .site-header nav a.btn { margin-left: 0; }
 
-  .art-card, .show-card, .event-list, .sidebar, .learn-card, .visit-boxes, .building, .explore-box, .step {
+  #hero, #info, #featured .container, .visit-top, .events-page, .welcome, .show-grid, .steps, #contact .container, .footer-top {
+    flex-direction: column;
+    gap: 24px;
+  }
+  #hero img, .hero-text, #info .box, #featured img, .building, .visit-boxes, .event-list, .sidebar, .step {
     width: 100%;
+    flex: none;
   }
 
-  .mission {
-    margin-top: 60px;
+  .cards, .art-grid, .learn-grid, .explore-row, .give-grid, #stats { flex-wrap: wrap; }
+  #stats { row-gap: 24px; }
+  .card, .art-card, .learn-card, .explore-box, .give-grid .info-box, .stat {
+    flex: 1 1 calc(50% - 24px);
+    width: auto;
   }
+
+  .event { gap: 24px; }
+  .past-row { flex-wrap: wrap; gap: 8px; }
+  .past-row b { width: 100%; }
+  #contact .container { align-items: flex-start; }
+  #hero h1, .page-intro h1 { font-size: 36px; }
+  .mission { margin-top: 40px; }
+}
+
+@media (max-width: 600px) {
+  .card, .art-card, .learn-card, .explore-box, .give-grid .info-box { flex-basis: 100%; }
+  .event {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .footer form { flex-direction: column; }
+  .footer input { width: 100%; }
+  .site-header nav a { font-size: 14px; }
+  #hero h1, .page-intro h1 { font-size: 32px; }
+  .section-title { font-size: 24px; }
 }
