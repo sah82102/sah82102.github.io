@@ -579,6 +579,8 @@ h1, h2, h3{
   color: white;
 }
 
+.side-box.dark h3 { color: white; }
+
 .side-box.dark p {
   color: #f7f4ee;
   margin-bottom: 30px;
