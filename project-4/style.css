@@ -745,7 +745,7 @@ h1, h2, h3{
 
 .mission {
   background:#12263a;
-  margin-top:280px;
+  margin-top: 50px;
   padding:54px 0 70px 0;
 }
 
@@ -775,17 +775,20 @@ h1, h2, h3{
 
 .explore-box {
   background: white;
-  height: 230px;
   border: 1px solid #e3dfd6;
   border-radius: 6px;
-  padding: 20px;
-  display: flex;
-  align-items: flex-end;
+  padding: 12px;
   font-family: "DM Sans", sans-serif;
   font-weight: normal;
   font-size: 20px;
   flex: 1;
 }
+.explore-box img {
+  height: 140px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.explore-box p { margin: 14px 4px 6px 4px; }
 .join-cta { margin-top: 0; }
 .join-cta .btn { margin-top: 20px; }
 .give-grid { display: flex; gap: 24px; margin-bottom: 60px; }
