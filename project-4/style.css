@@ -50,7 +50,7 @@ h1, h2, h3{
   background: #c93c20;
   color: white;
   font-family: "DM Sans", sans-serif;
-  font-weight: bold;
+  font-weight: normal;
   font-size: 16px;
   padding: 12px 24px;
   border: none;
@@ -97,7 +97,7 @@ h1, h2, h3{
 .label {
   color: #c93c20;
   font-size: 12px;
-  font-weight: bold;
+  font-weight: normal;
   letter-spacing: 2px;
   margin: 0 0 10px 0; }
 .hero-text .label {
@@ -117,6 +117,7 @@ h1, h2, h3{
 .box b {
   color: #12263a;
   font-size: 15px;
+  font-weight: normal;
 }
 
 .hero-text .box { margin: 20px 0; }
@@ -249,6 +250,7 @@ h1, h2, h3{
 .footer h4 {
   color: #f4c95d;
   font-size: 14px;
+  font-weight: normal;
   margin: 4px 0 16px 0;
 }
 
@@ -327,7 +329,7 @@ h1, h2, h3{
 }
 
 .site-header nav a.active {
-  font-weight:bold;
+  font-weight:normal;
   border-bottom:2px solid #c93c20;
   padding-bottom:4px;
 }
@@ -356,7 +358,7 @@ h1, h2, h3{
     border-radius: 30px;
     padding: 8px 20px;
     font-family: "DM Sans", sans-serif;
-    font-weight: bold;
+    font-weight: normal;
 }
 .filters a.on { background: #12263a; color: white; }
 .section-title {
@@ -375,7 +377,7 @@ h1, h2, h3{
 .tag {
   color: #1a7a5e;
   font-family: "DM Sans", sans-serif;
-  font-weight: bold;
+  font-weight: normal;
   font-size: 13px;
   margin: 16px 0 4px 0;
 }
@@ -388,7 +390,7 @@ h1, h2, h3{
 .red-link {
   color:#c93c20;
   font-family:"DM Sans", sans-serif;
-  font-weight:bold;
+  font-weight:normal;
   text-decoration:underline;
 }
 .outline-btn{
@@ -398,7 +400,7 @@ h1, h2, h3{
     background: white;
     padding: 10px 36px;
     font-family: "DM Sans", sans-serif;
-    font-weight: bold;
+    font-weight: normal;
 }
 
 .outline-btn:hover, .white-btn:hover {
@@ -500,6 +502,7 @@ h1, h2, h3{
 
 .past-row b {
   width: 40%;
+  font-weight: normal;
 }
 
 .past-row span { color: #5f646b; font-size: 16px; }
@@ -591,7 +594,7 @@ h1, h2, h3{
   background:white;
   border-radius:4px;
   padding:12px 36px;
-  font-weight:bold;
+  font-weight:normal;
 }
 
 .learn-grid {
@@ -629,7 +632,7 @@ h1, h2, h3{
 .learn-card li::before {
   content: "✓  ";
   color: #1a7a5e;
-  font-weight: bold;
+  font-weight: normal;
 }
 
 .learn-card .btn, .learn-card .outline-btn {
@@ -659,7 +662,7 @@ h1, h2, h3{
   width: 420px;
 }
 
-.step b { font-size: 20px; }
+.step b { font-size: 20px; font-weight: normal; }
 .step p {
   color: #5f646b;
   font-size: 14px;
@@ -673,7 +676,7 @@ h1, h2, h3{
   border-radius: 50%;
   text-align: center;
   line-height: 44px;
-  font-weight: bold;
+  font-weight: normal;
   font-size: 18px;
 }
 .field-trip .btn {
