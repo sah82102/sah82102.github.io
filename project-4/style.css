@@ -693,22 +693,27 @@ h1, h2, h3{
   margin: 50px 0 40px 0;
 }
 
-.welcome {
+.about-top {
   display: flex;
-  gap: 300px;
-  padding-top: 30px;
+  align-items: center;
+  gap: 48px;
+  padding-top: 60px;
+  padding-bottom: 10px;
 }
-
-.welcome h2 {
-  font-family: Georgia, serif;
-  font-weight: normal;
-  font-size: 30px;
-}
-.welcome p {
+.about-text { flex: 1; }
+.about-top h1 { font-size: 42px; margin: 0 0 8px 0; }
+.about-tagline {
+  color: #5f646b;
   font-family: "DM Sans", sans-serif;
   font-size: 20px;
-  max-width: 613px;
-  margin: 10px 0 0 0;
+  margin: 0 0 20px 0;
+}
+.about-text p { font-family: "DM Sans", sans-serif; font-size: 17px; line-height: 1.6; }
+.about-text .btn { margin-top: 10px; }
+.about-top img {
+  width: 50%;
+  flex-shrink: 0;
+  border-radius: 4px;
 }
 
 .mission {
@@ -764,6 +769,9 @@ h1, h2, h3{
 .give-grid .info-box p { margin-bottom: 30px; }
 
 @media (max-width: 900px) {
+  .about-top { flex-direction: column; gap: 24px; }
+  .about-top img { width: 100%; }
+
   .container { padding: 0 24px; }
 
   .site-header .container {
