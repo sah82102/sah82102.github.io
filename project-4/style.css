@@ -23,7 +23,7 @@ a {
 }
 
 h1, h2, h3{
-    font-family: "DM Serif Display", serif;
+    font-family: Georgia, serif;
     font-weight: normal;
     color: #12263a;
 }
@@ -192,7 +192,7 @@ h1, h2, h3{
 
 .stat .number{
     color: #12263a;
-    font-family: "DM Serif Display", serif;
+    font-family: Georgia, serif;
     font-weight: normal;
     font-size: 49px;
     line-height: 1.2;
@@ -215,7 +215,7 @@ h1, h2, h3{
   justify-content: space-between;
   align-items: center; }
 #contact h2{
-    font-family: "DM Serif Display", serif;
+    font-family: Georgia, serif;
     font-weight: normal;
     font-size: 39px;
     margin: 0;
@@ -336,7 +336,7 @@ h1, h2, h3{
 
 .page-intro { padding-top: 60px; padding-bottom: 30px; }
 .page-intro h1 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 61px;
   margin: 0;
@@ -362,7 +362,7 @@ h1, h2, h3{
 }
 .filters a.on { background: #12263a; color: white; }
 .section-title {
-  font-family:"DM Serif Display", serif;
+  font-family:Georgia, serif;
   font-weight:normal;
   font-size:36px;
   margin:30px 0 20px 0;
@@ -445,7 +445,7 @@ h1, h2, h3{
 }
 
 .more-card h2 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 32px;
 }
@@ -469,7 +469,7 @@ h1, h2, h3{
 .show-card img { height: auto; }
 
 .show-card h2 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 32px;
   margin: 0;
@@ -534,7 +534,7 @@ h1, h2, h3{
   height: 84px;
   border-radius: 4px;
   text-align: center;
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 32px;
   padding-top: 10px;
@@ -546,7 +546,7 @@ h1, h2, h3{
   font-family: "DM Sans", sans-serif;
   font-size: 14px; }
 .event-info h3 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-size: 27px;
   margin: 0;
 }
@@ -567,7 +567,7 @@ h1, h2, h3{
 }
 
 .side-box h3 {
-  font-family:"DM Serif Display", serif;
+  font-family:Georgia, serif;
   font-size:27px;
   margin:0 0 10px 0;
 }
@@ -614,7 +614,7 @@ h1, h2, h3{
 
 .learn-card img { height: auto; }
 .learn-card h2 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 32px;
   margin: 24px 0 4px 0;
@@ -737,7 +737,7 @@ h1, h2, h3{
 }
 
 .welcome h2 {
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 39px;
 }
@@ -763,7 +763,7 @@ h1, h2, h3{
 
 .mission h2 {
   color: #f7f4ee;
-  font-family: "DM Serif Display", serif;
+  font-family: Georgia, serif;
   font-weight: normal;
   font-size: 39px;
   line-height: 1.25;
